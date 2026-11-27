@@ -1,4 +1,4 @@
-# Array-Program---Patient-Sorting-Billing-Categorization
+# Array-Program---Patient-Sorting-Billing-Categorization  | C++ | Member
 a. Recategorize patients into the following age groups:
   o 0–17: Pediatrics & Adolescents
   o 18–25: Young Adults / University Students
